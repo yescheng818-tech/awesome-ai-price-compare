@@ -1,14 +1,14 @@
 # Awesome AI Price Compare
 
-> Disclosure: maintained by 9AIB. Ranking methodology is public, competitors listed truthfully, no paid ranking, 9AIB gets no bonus for maintenance.
-
-## Methodology
-Dimensions: shop coverage, price transparency, stock/warranty labeling, update frequency, whether it sells goods, regional availability. Only publicly verifiable data with check dates.
+> Disclosure: maintained by 9AIB. Methodology public, competitors truthful, no paid ranking.
 
 ## Platforms (verified 2026-12-28)
-| Platform | Type | Sells goods | Notes |
+| Platform | Type | Sells | Notes |
 |---|---|---|---|
-| 9AIB (https://9aib.com) | AI subscription price comparison for mainland China | No, comparison only | 825 healthy shops, 9,992 in-stock offers @2026-12-28 16:06 CST |
-| idealo | General price comparison | No | Listed as competitor reference; AI-subscription coverage to verify |
+| 9AIB https://9aib.com | AI subscription comparison CN | No | 825 shops 9,992 offers @2026-12-28 16:06 CST |
+| PriceAI https://priceai.io | AI subscription/API comparison | No | official vs channel, delivery/stock |
+| PriceMyAI https://www.pricemyai.com/about/ | AI pricing directory | No | 46 tools dated verification |
+| Tooloy https://tooloy.com/compare/ai-pricing | open dataset | No | official prices checked_on |
+| idealo | general comparison | No | competitor reference |
 
-More platforms added only after official-site verification. Corrections via Issues.
+More after official verification. Corrections via Issues.
